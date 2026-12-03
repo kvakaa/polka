@@ -12,7 +12,7 @@ Shake your mouse while dragging — a shelf appears. Drop files in, gather more,
 ![No limits](https://img.shields.io/badge/shelves-unlimited-8A5CF6)
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
 
-[Download](#install) · [Features](#features) · [Shortcuts](#shortcuts) · [Build from source](#build-from-source) · [Русский](#по-русски)
+[Download](https://github.com/kvakaa/polka/releases/latest) · [Features](#features) · [Shortcuts](#shortcuts) · [Build from source](#build-from-source) · [Русский](#по-русски)
 
 <br>
 
@@ -89,7 +89,7 @@ Moving files between apps, windows, Spaces and desktops is clumsy when both ends
 
 ## Install
 
-1. Download `Polka.zip` from the [latest release](../../releases/latest) and move **Polka.app** to `/Applications`.
+1. Download `Polka.zip` from the [latest release](https://github.com/kvakaa/polka/releases/latest) and move **Polka.app** to `/Applications`.
 2. Polka isn't notarized by Apple, so the first launch needs one extra step: **right-click Polka → Open → Open**.
    Or in Terminal: `xattr -dr com.apple.quarantine /Applications/Polka.app`
 3. On first launch Polka asks for everything it needs at once:
@@ -101,7 +101,7 @@ Moving files between apps, windows, Spaces and desktops is clumsy when both ends
 
 ## Build from source
 
-Requires macOS 14+ and Xcode 26 or newer (for the Liquid Glass APIs). No Xcode project, no dependencies.
+Requires macOS 14+ (Apple silicon) and Xcode 26 or newer (for the Liquid Glass APIs). No Xcode project, no dependencies.
 
 ```bash
 git clone https://github.com/kvakaa/polka.git
